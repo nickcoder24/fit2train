@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personalized Program - Train2Fit</title>
+    <link rel="stylesheet" href="personalized.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-content">
+            <div class="logo">TRAIN2FIT</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="personalized-program.html" class="active">Programs</a></li>
+                <li><a href="progress-tracker.html">Progress</a></li>
+                <li><a href="nutrition-plan.html">Nutrition</a></li>
+                <li><a href="expert-coaching.html">Coaching</a></li>
+            </ul>
+            <button class="btn-profile">JD</button>
+        </div>
+    </nav>
+
+    <div class="main-container">
+        <div class="page-header">
+            <h1>Your Personalized Program</h1>
+            <p>Custom workouts designed specifically for your goals</p>
+        </div>
+
+        <div class="program-setup">
+            <div class="setup-card">
+                <h3>Fitness Goal</h3>
+                <div class="goal-options">
+                    <button class="goal-btn active" data-goal="muscle">Build Muscle</button>
+                    <button class="goal-btn" data-goal="weight">Lose Weight</button>
+                    <button class="goal-btn" data-goal="strength">Gain Strength</button>
+                    <button class="goal-btn" data-goal="endurance">Improve Endurance</button>
+                </div>
+            </div>
+
+            <div class="setup-card">
+                <h3>Experience Level</h3>
+                <div class="level-options">
+                    <button class="level-btn" data-level="beginner">Beginner</button>
+                    <button class="level-btn active" data-level="intermediate">Intermediate</button>
+                    <button class="level-btn" data-level="advanced">Advanced</button>
+                </div>
+            </div>
+
+            <div class="setup-card">
+                <h3>Weekly Commitment</h3>
+                <input type="range" id="daysSlider" min="2" max="7" value="4" class="slider">
+                <div class="slider-value"><span id="daysValue">4</span> days per week</div>
+            </div>
+        </div>
+
+        <div class="current-program">
+            <h2>This Week's Workout Plan</h2>
+            <div class="workout-grid">
+                <div class="workout-card">
+                    <div class="day-badge">Monday</div>
+                    <h3>Upper Body Strength</h3>
+                    <div class="workout-details">
+                        <span>⏱️ 45 min</span>
+                        <span>🔥 320 cal</span>
+                        <span>💪 8 exercises</span>
+                    </div>
+                    <ul class="exercise-list">
+                        <li>Bench Press - 4 sets x 10 reps</li>
+                        <li>Bent Over Rows - 4 sets x 12 reps</li>
+                        <li>Shoulder Press - 3 sets x 10 reps</li>
+                        <li>Bicep Curls - 3 sets x 12 reps</li>
+                    </ul>
+                    <button class="btn-start">Start Workout</button>
+                </div>
+
+                <div class="workout-card">
+                    <div class="day-badge">Tuesday</div>
+                    <h3>Lower Body Power</h3>
+                    <div class="workout-details">
+                        <span>⏱️ 50 min</span>
+                        <span>🔥 380 cal</span>
+                        <span>💪 7 exercises</span>
+                    </div>
+                    <ul class="exercise-list">
+                        <li>Squats - 4 sets x 10 reps</li>
+                        <li>Romanian Deadlifts - 4 sets x 10 reps</li>
+                        <li>Leg Press - 3 sets x 12 reps</li>
+                        <li>Calf Raises - 4 sets x 15 reps</li>
+                    </ul>
+                    <button class="btn-start">Start Workout</button>
+                </div>
+
+                <div class="workout-card">
+                    <div class="day-badge">Wednesday</div>
+                    <h3>Active Recovery</h3>
+                    <div class="workout-details">
+                        <span>⏱️ 30 min</span>
+                        <span>🔥 150 cal</span>
+                        <span>💪 Cardio + Stretch</span>
+                    </div>
+                    <ul class="exercise-list">
+                        <li>Light Cycling - 15 minutes</li>
+                        <li>Yoga Flow - 10 minutes</li>
+                        <li>Stretching Routine - 5 minutes</li>
+                    </ul>
+                    <button class="btn-start">Start Workout</button>
+                </div>
+
+                <div class="workout-card">
+                    <div class="day-badge">Thursday</div>
+                    <h3>Push Day</h3>
+                    <div class="workout-details">
+                        <span>⏱️ 45 min</span>
+                        <span>🔥 340 cal</span>
+                        <span>💪 8 exercises</span>
+                    </div>
+                    <ul class="exercise-list">
+                        <li>Incline Press - 4 sets x 10 reps</li>
+                        <li>Dips - 3 sets x 12 reps</li>
+                        <li>Lateral Raises - 3 sets x 15 reps</li>
+                        <li>Tricep Extensions - 3 sets x 12 reps</li>
+                    </ul>
+                    <button class="btn-start">Start Workout</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="program-insights">
+            <h2>Program Insights</h2>
+            <div class="insights-grid">
+                <div class="insight-card">
+                    <div class="insight-icon">📈</div>
+                    <h3>Progressive Overload</h3>
+                    <p>Your weights will increase by 5% each week to ensure continuous muscle growth</p>
+                </div>
+                <div class="insight-card">
+                    <div class="insight-icon">⚖️</div>
+                    <h3>Balanced Training</h3>
+                    <p>Equal focus on all muscle groups to prevent imbalances and injuries</p>
+                </div>
+                <div class="insight-card">
+                    <div class="insight-icon">🎯</div>
+                    <h3>Goal Focused</h3>
+                    <p>Every exercise is selected to help you reach your muscle building goals faster</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="personalized-program.js"></script>
+</body>
+</html>
